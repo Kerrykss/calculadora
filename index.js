@@ -1,6 +1,11 @@
 // Función para sumar dos números
 function sumar(num1, num2) {
   return num1 + num2;
+  // Función para restar dos números
+function restar(num1, num2) {
+  return num1 - num2;
+}
+
 }
 
 // Función principal del programa
